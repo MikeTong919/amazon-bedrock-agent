@@ -3,3 +3,5 @@ awscli
 botocore
 opensearch-py
 retrying
+termcolor 
+rich
